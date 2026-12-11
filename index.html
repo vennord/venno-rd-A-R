@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#14141d">
+<title>VENNO RD — For A&amp;R · Hoy Se Bebe, Mañana Vemo</title>
+<meta name="description" content="VENNO's debut album Hoy Se Bebe, Mañana Vemo: the full album in order, the vision, and what we're looking for.">
+<meta property="og:title" content="VENNO RD — For A&amp;R">
+<meta property="og:description" content="Hoy Se Bebe, Mañana Vemo. 19 songs, two sides, one story.">
+<meta property="og:image" content="venno-room.jpg">
+<link rel="icon" href="cover-512.jpg">
+<style>
+/* #14141d night, periwinkle accent, Artico title, Georgia, mono labels */
+@font-face{font-family:Artico;src:url(artico.woff) format('woff');font-display:swap}
+:root{color-scheme:dark;--accent:#b0c8ff;--glow:#233965;--muted:#c5bdc5;--line:#ffffff26;--ink:#fff4ea;--bg:#14141d;--ember:#ff8a5c;--venom:#b48cff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 95% 0%,var(--glow),transparent 40rem),var(--bg);color:var(--ink);font:16px/1.5 Arial,sans-serif;-webkit-tap-highlight-color:transparent;overflow-x:clip}
+body.playing{padding-bottom:calc(83px + env(safe-area-inset-bottom))}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+h1,h2,h3,p,figure,ul{margin:0}ul{padding:0;list-style:none}.wrap{position:relative;z-index:1;width:min(1260px,92vw);margin:auto}
+.mono,.button,.track-time,.track-num{font:700 11px/1.3 ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.11em}.tag{color:var(--accent)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.sky{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.orb{position:absolute;border-radius:50%;will-change:transform;transform:translateZ(0)}
+.o1{width:60vmax;height:60vmax;left:-20vmax;top:-24vmax;background:radial-gradient(circle,rgba(60,80,170,.32),transparent 65%);animation:d1 28s ease-in-out infinite alternate}
+.o2{width:52vmax;height:52vmax;right:-20vmax;top:10vh;background:radial-gradient(circle,rgba(110,100,220,.24),transparent 65%);animation:d2 34s ease-in-out infinite alternate}
+.o3{width:44vmax;height:44vmax;left:18vw;bottom:-26vmax;background:radial-gradient(circle,rgba(255,122,77,.12),transparent 62%);animation:d3 24s ease-in-out infinite alternate}
+@keyframes d1{to{transform:translate(18vw,14vh) scale(1.15)}}
+@keyframes d2{to{transform:translate(-22vw,20vh) scale(.9)}}
+@keyframes d3{to{transform:translate(-16vw,-12vh) scale(1.2)}}
+#stars{position:absolute;inset:0;width:100%;height:100%}
+
+.mast{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0;padding-top:calc(22px + env(safe-area-inset-top));border-bottom:1px solid var(--line)}
+.mast svg{display:block;width:101px;height:auto}.mast p{text-align:right}
+@media(max-width:720px){.mast{padding:16px 0;padding-top:calc(16px + env(safe-area-inset-top))}.mast svg{width:82px}.mast p{font-size:9px}}
+
+.hero{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:clamp(24px,4vw,68px);align-items:center;padding:clamp(36px,5.4vw,80px) 0 42px}
+.hero h1{font:400 clamp(3.2rem,6.2vw,6.8rem)/.9 Artico,Arial,sans-serif;letter-spacing:-.08em;text-transform:lowercase;margin:12px 0 17px;overflow-wrap:anywhere}
+.hero .note{font-size:clamp(17px,1.6vw,21px);max-width:44ch}
+.concept{color:var(--muted);font-size:14px;margin:14px 0 21px;max-width:53ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.button{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#161620;background:var(--accent);border:1px solid var(--accent);padding:12px 16px}
+.button:hover{background:var(--ink);border-color:var(--ink)}
+.button.ghost{background:transparent;color:var(--accent);border-color:var(--line)}.button.ghost:hover{border-color:var(--accent);background:transparent}
+.art{position:relative;min-width:0}
+.art img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line)}
+.art figcaption{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 0;color:var(--muted);font-size:10px}
+@media(max-width:720px){.hero{display:flex;flex-direction:column;align-items:stretch;gap:20px;padding:26px 0 16px}.hero h1{font-size:clamp(2.9rem,12vw,4.6rem);margin:8px 0 12px}.concept{margin:11px 0 14px}.hero .note{font-size:16px}.art{order:-1}.art figcaption{padding:6px 0}}
+
+.sec{padding:34px 0 40px;border-top:1px solid var(--line);scroll-margin-top:18px}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:18px}
+.sec h2{font:400 clamp(2rem,4vw,3.6rem)/1 Georgia,serif;letter-spacing:-.055em}
+.lede{color:var(--muted);font-size:15px;max-width:70ch;margin-bottom:22px}
+.lede strong{color:var(--ink)}
+
+/* What I want */
+.letter{font:400 clamp(18px,1.9vw,24px)/1.45 Georgia,serif;max-width:52ch;margin-bottom:26px}
+.letter .mono{display:block;margin-top:12px;color:var(--accent);font-size:11px}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.plan{border:1px solid var(--line);padding:22px 22px 24px;background:#ffffff06}
+.plan.moon{border-color:#b48cff66;background:linear-gradient(160deg,#b48cff14,#ff8a5c0d 70%,transparent)}
+.plan h3{font:400 clamp(1.5rem,2.6vw,2.2rem)/1.05 Georgia,serif;letter-spacing:-.04em;margin:8px 0 6px}
+.plan .sub{color:var(--muted);font-size:14px;margin-bottom:16px}
+.plan .moon-tag{color:var(--venom)}
+.phase{margin-top:16px}.phase>.mono{color:var(--ember);display:block;margin-bottom:8px}
+.plan li{position:relative;padding:7px 0 7px 22px;border-top:1px solid #ffffff14;font-size:15px}
+.plan li::before{content:"";position:absolute;left:2px;top:15px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.plan.moon li::before{background:linear-gradient(135deg,var(--venom),var(--ember))}
+.plan li b{color:var(--ink)}
+@media(max-width:860px){.plans{grid-template-columns:1fr}}
+
+.need{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:22px;border-top:1px solid var(--line)}
+.need div{padding:16px 18px 18px 0;border-bottom:1px solid var(--line)}
+.need .mono{color:var(--accent)}.need p{color:var(--muted);font-size:14px;margin-top:6px;max-width:36ch}
+@media(max-width:860px){.need{grid-template-columns:1fr}}
+.want-you{margin-top:26px;padding:24px;border:1px solid #b0c8ff55;background:linear-gradient(135deg,#b0c8ff12,#b48cff10 60%,transparent)}
+.want-you h3{font:400 clamp(1.7rem,3vw,2.6rem)/1.05 Georgia,serif;letter-spacing:-.04em;margin:8px 0 10px}
+.want-you p{font-size:16px;max-width:70ch;margin-bottom:14px}
+.want-you li{padding:8px 0;border-top:1px solid #ffffff14;font-size:15px;color:var(--muted)}.want-you li b{color:var(--ink)}
+
+/* The project */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line);margin:4px 0 26px}
+.facts div{padding:16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts b{display:block;font:400 clamp(1.4rem,2.4vw,2rem)/1.05 Georgia,serif;letter-spacing:-.03em;margin-top:6px}
+.facts .mono{color:var(--muted);font-size:10px}
+@media(max-width:860px){.facts{grid-template-columns:1fr 1fr}}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px)}
+.cols p{color:var(--muted);font-size:15px;margin-bottom:12px}.cols p strong{color:var(--ink)}
+.quote{font:italic 400 clamp(20px,2.2vw,28px)/1.35 Georgia,serif;color:var(--ink);border-left:2px solid var(--venom);padding-left:16px;margin:6px 0 18px}
+.sides{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+.side{border:1px solid var(--line);padding:16px}.side .mono{color:var(--accent)}.side b{display:block;font:400 26px/1.05 Georgia,serif;margin:6px 0}.side p{margin:0;font-size:14px}
+.feat{margin-top:20px}.feat .mono{color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{border:1px solid var(--line);padding:7px 12px;font-size:14px}.chip.yes{border-color:var(--accent);color:var(--accent)}
+.chip small{font:700 9px ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;margin-left:6px;opacity:.75}
+@media(max-width:860px){.cols,.sides{grid-template-columns:1fr}}
+
+/* Songs */
+.all-row{display:flex;gap:8px;flex-wrap:wrap}
+.all{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--accent);border:1px solid var(--line);padding:10px 14px;white-space:nowrap}
+.all:hover{border-color:var(--accent)}
+.status{margin-bottom:14px;color:var(--muted);font-size:13px;max-width:86ch}
+.side-label{display:flex;justify-content:space-between;gap:12px;padding:18px 9px 8px;color:var(--muted)}
+.side-label b{color:var(--ink);font:400 22px/1 Georgia,serif;letter-spacing:-.03em;text-transform:none}
+.track-list{border-top:1px solid var(--line)}
+.track{display:grid;grid-template-columns:36px 1fr 51px 36px 36px;align-items:center;gap:9px;width:100%;padding:10px 9px;border-bottom:1px solid var(--line);cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.track:hover,.track.on{background:#ffffff0d}
+.track.on .track-title,.track.on .track-num{color:var(--accent)}
+.track-title{display:block;font-size:clamp(16px,2vw,21px);font-weight:700;line-height:1.17;overflow-wrap:anywhere}
+.track-title i{font:700 9px ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-style:normal;margin-left:8px;vertical-align:middle}
+.track-num,.track-time{color:var(--muted)}
+.pg{display:block;height:2px;margin-top:7px;background:var(--line);overflow:hidden;visibility:hidden}
+.track.on .pg{visibility:visible}
+.pg b{display:block;height:100%;width:100%;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,var(--accent),var(--ember))}
+.track-icon,.dl{border:1px solid var(--line);border-radius:50%;width:33px;height:33px;display:grid;place-items:center;color:var(--accent);background:transparent;padding:0}
+.track-icon svg,.dl svg{width:13px;height:13px}
+.dl{color:var(--muted);text-decoration:none}.dl:hover{color:var(--ink);border-color:var(--accent)}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.brand p{color:var(--muted);font-size:14px;max-width:60ch}.brand a{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#161620;background:var(--accent);border:1px solid var(--accent);padding:12px 16px;white-space:nowrap}.brand a:hover{background:var(--ink);border-color:var(--ink)}
+.reply{margin:18px 0 50px;font-size:14px}.reply .mono{display:block;margin-top:8px;color:var(--accent)}
+@media(max-width:720px){.sec-head{flex-direction:column;align-items:flex-start}.all{padding:8px;font-size:9px}.track{grid-template-columns:23px 1fr 32px 32px;gap:7px;padding:9px 3px}.track-time{display:none}.track-icon,.dl{width:30px;height:30px}}
+
+.dock{position:fixed;z-index:5;bottom:0;left:0;right:0;background:#14141dfa;border-top:1px solid var(--line);min-height:69px;padding:10px 4vw;padding-bottom:calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:10px}
+.dock[hidden]{display:none}
+.now{display:grid;gap:2px;min-width:0}.now strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ctl{display:flex;align-items:center;gap:8px;flex:none}
+.ctl button{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:transparent;display:grid;place-items:center;padding:0;color:var(--ink)}
+.ctl button.pp{width:44px;height:44px;background:var(--accent);border-color:var(--accent);color:#161620}
+.ctl svg{width:15px;height:15px}
+.dock .t{color:var(--muted);font:700 11px ui-monospace,Menlo,monospace;letter-spacing:.06em;white-space:nowrap}
+.dbar{position:absolute;left:0;right:0;top:-1px;height:2px;cursor:pointer}
+.dbar::before{content:"";position:absolute;inset:-8px 0}
+.dbar b{display:block;height:100%;width:100%;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,var(--accent),var(--ember))}
+@media(max-width:720px){.now strong{font-size:12px}.dock .t{display:none}}
+
+.wip{display:inline-block;font:700 9px/1 ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ember);border:1px solid #ff8a5c66;padding:4px 7px;margin-left:9px;vertical-align:middle;white-space:nowrap}
+.wip-key{color:var(--ember);font-weight:700}
+.contact .letter{margin-bottom:20px}
+.reach{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-bottom:60px}
+.reach>*{display:block;padding:16px 18px 18px 0;border-bottom:1px solid var(--line);text-decoration:none;min-width:0}
+.reach .mono{color:var(--accent)}.reach b{display:block;font:400 clamp(17px,1.7vw,21px)/1.3 Georgia,serif;margin-top:6px;overflow-wrap:anywhere}
+.reach a:hover b{color:var(--accent)}
+@media(max-width:860px){.reach{grid-template-columns:1fr}}
+@media(max-width:720px){.wip{margin:5px 0 0;display:table}}
+</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><canvas id="stars"></canvas></div>
+
+<header class="wrap mast"><a href="#" aria-label="VENNO"><svg aria-label="VENNO" role="img" viewBox="42 5 3578 734" xmlns="http://www.w3.org/2000/svg"><g fill="currentColor" transform="translate(0 720) scale(1 -1)"><path d="M42 696V0H370L698 696H659L370 110L81 696Z"/><path d="M120 696H627V520H302V432H572V265H302V176H627V0H120Z" transform="translate(740 0)"/><path d="M99 1V697H138L624 224V697H661V1Z" transform="translate(1480 0)"/><path d="M99 1V697H138L624 224V697H661V1Z" transform="translate(2220 0)"/><path d="M370 715Q449 715 515.5 676Q582 637 621 570Q660 503 660 425V271Q660 193 621 126Q582 59 515.5 20Q449 -19 370 -19Q291 -19 224.5 20Q158 59 119 126Q80 193 80 271V425Q80 503 119 570Q158 637 224.5 676Q291 715 370 715ZM370 155Q417 155 447 189Q477 223 477 271V426Q477 475 447 508Q417 541 370 541Q322 541 292 508Q262 475 262 426V271Q262 223 292 189Q322 155 370 155Z" transform="translate(2960 0)"/></g></svg></a><p class="mono">Hoy Se Bebe, Mañana Vemo<br><span class="tag">For A&amp;R</span></p></header>
+
+<main class="wrap">
+
+<section class="hero" aria-labelledby="title">
+ <div>
+  <p class="mono tag">VENNO RD · For A&amp;R · 2027</p>
+  <h1 id="title">hoy se bebe, mañana vemo.</h1>
+  <p class="note">Thank you for taking the time. This is my debut album: 19 songs, two sides, one story. Everything is on this page: what I’m looking for, what’s already built, and the full album in order.</p>
+  <p class="concept">I’m fully independent, I own 100% of my masters, and I paid for this album myself. I’m not here with a demo and a dream. I’m here with a finished project, looking for the right partner to take it further.</p>
+  <div class="btns"><a href="#listen" class="button">Hear the album <span aria-hidden="true">↓</span></a><a href="#want" class="button ghost">What I’m looking for <span aria-hidden="true">↓</span></a></div>
+ </div>
+ <figure class="art"><img src="venno-room.jpg" alt="VENNO sitting on the edge of a bed in a sea-facing room at dusk" width="1600" height="893"><figcaption class="mono"><span>Side A · the perfect moment</span><span>VENNO</span></figcaption></figure>
+</section>
+
+<section class="sec" id="want" aria-labelledby="want-h">
+ <div class="sec-head"><h2 id="want-h">What I’m looking for.</h2><span class="mono tag">01 · The ask</span></div>
+ <p class="letter">I’ll keep it simple. The music is made, the visuals are being shot, and the rollout is planned. What I need now is reach, and a team that believes in the artist, not just the album.<span class="mono">— Roberto</span></p>
+
+ <div class="need">
+  <div><span class="mono">01 · Reach</span><p>Marketing and DSP muscle to take a finished album from Miami and Santo Domingo to the whole Latin world.</p></div>
+  <div><span class="mono">02 · Doors</span><p>Radio, editorial playlists, sync, and the relationships that turn a feature or a release into an event.</p></div>
+  <div><span class="mono">03 · The long game</span><p>A partner who builds a career with me, not just one campaign. I’m open to talking about the right structure.</p></div>
+ </div>
+
+ <div class="want-you">
+  <span class="mono tag">What’s already built</span>
+  <h3>You’re not starting from zero.</h3>
+  <ul>
+   <li><b>The album:</b> 19 songs, sequenced into Side A and Side B. The last three are being finished this week.</li>
+   <li><b>Mastering:</b> Eddie Ortega, whose credits include immersive mixes on Bad Bunny’s <i>X 100PRE</i> and <i>EL ÚLTIMO TOUR DEL MUNDO</i>, plus Drake, J Balvin, Nicky Jam, Anuel AA and Eladio Carrión.</li>
+   <li><b>The rollout:</b> first single in February 2027, a second single in March, and the album in April.</li>
+   <li><b>The visuals:</b> a full 1990s-anime visual world, music videos and a short film shot in the Dominican Republic, and a 4K documentary on the making of the album.</li>
+   <li><b>Features:</b> Kiko el Crazy is on “lmk...”, and we’re finalizing 3–4 big features instead of a long list.</li>
+   <li><b>Growth already running:</b> a playlist campaign and a short-form clipping campaign are live and building toward release.</li>
+  </ul>
+ </div>
+</section>
+
+<section class="sec" id="project" aria-labelledby="project-h">
+ <div class="sec-head"><h2 id="project-h">The project.</h2><span class="mono tag">02 · The album</span></div>
+
+ <div class="facts">
+  <div><span class="mono">Tracks</span><b>19</b></div>
+  <div><span class="mono">Structure</span><b>Side A / Side B</b></div>
+  <div><span class="mono">Album</span><b>April 2027</b></div>
+  <div><span class="mono">Masters</span><b>100% owned</b></div>
+ </div>
+
+ <div class="cols">
+  <div>
+   <p class="quote">“Both sides of my life in 45 minutes.”</p>
+   <p><strong>Hoy Se Bebe, Mañana Vemo</strong> is about covering heartbreak with freedom, and then realizing that what you lost is something you’ll never forget. It’s about a first love that lasted longer than anyone expected, ended faster than it should have, and left you wondering whether any of it was real.</p>
+   <p>The whole album runs on <strong>contrast</strong>. The beats are upbeat and built for dancing, and the lyrics go somewhere darker. The thesis line is <strong>“ahora soy Venno pero extraño a Roberto”</strong>: I’m VENNO now, but I miss Roberto.</p>
+  </div>
+  <div>
+   <p>I’m 21, Dominican, raised partly in Santo Domingo, and based in Miami. I write in Spanish, English and everything in between, so the sound moves between urbano, house and electronic. I mixed most of this album myself, and my catalog anchor, <strong>MIRAMAR</strong>, is at about 2 million streams.</p>
+   <div class="sides">
+    <div class="side"><span class="mono">Side A · Day</span><b>Casa de Campo.</b><p>A place made for letting go: the perfect moment you never want to leave.</p></div>
+    <div class="side"><span class="mono">Side B · Night</span><b>Boca Chica.</b><p>The memory you can’t shake: the same love, seen after dark.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="listen" aria-labelledby="listen-h">
+ <div class="sec-head"><h2 id="listen-h">The album, in order.</h2><div class="all-row"><a class="all mono" href="VENNO-Side-A-demos.zip" download>Side A ↓</a><a class="all mono" href="VENNO-Side-B-demos.zip" download>Side B ↓</a></div></div>
+ <p class="status">These are demos and works in progress, not final masters. Songs marked <span class="wip-key">in progress</span> are being finished now. Tap any song and the album keeps playing in order. It works on your lock screen, in the car and over Bluetooth, and the arrow downloads any track.</p>
+ <div class="track-list" id="list"></div>
+ <div class="brand"><p>Want to see the visual direction? The brand book has the full look and feel of the album.</p><a class="mono" href="https://yocaptainjoe.github.io/venno-brand-book/#intro" target="_blank" rel="noopener">View brand book <span aria-hidden="true">↗</span></a></div>
+</section>
+
+<section class="sec contact" aria-labelledby="contact-h">
+ <div class="sec-head"><h2 id="contact-h">Let’s talk.</h2><span class="mono tag">03 · Next step</span></div>
+ <p class="letter">If you hear what I hear, I’d love to sit down. I’m ready when you are.<span class="mono">— Roberto · VENNO</span></p>
+ <div class="reach">
+  <a href="mailto:Robertpreiss@preissagency.net?subject=Hoy%20Se%20Bebe%2C%20Ma%C3%B1ana%20Vemo"><span class="mono">Email</span><b>Robertpreiss@preissagency.net</b></a>
+  <a href="https://instagram.com/venno.rd" target="_blank" rel="noopener"><span class="mono">Instagram</span><b>@venno.rd</b></a>
+  <div><span class="mono">Management</span><b>1601 Consulting dba #TheStateOfMind</b></div>
+ </div>
+</section>
+</main>
+
+<div class="dock" id="dock" hidden>
+ <div class="dbar"><b id="dBar"></b></div>
+ <div class="now" aria-live="polite"><small class="tag mono">Now playing</small><strong id="dT"></strong></div>
+ <div class="ctl">
+  <span class="t" id="dTime"></span>
+  <button id="dPrev" aria-label="Previous"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+  <button id="dPP" class="pp" aria-label="Pause"></button>
+  <button id="dNext" aria-label="Next"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+ </div>
+</div>
+
+<audio id="au" preload="metadata" playsinline></audio>
+<script>
+{
+/* [title, file, seconds, side, note] */
+const T=[["intro (pasa tiempo)","01-intro-pasa-tiempo.mp3",182,"SIDE A",""],["pa ti ti","02-pa-ti-ti.mp3",141,"SIDE A",""],["polvito rosa","03-polvito-rosa.mp3",156,"SIDE A",""],["ahora le da","04-ahora-le-da.mp3",125,"SIDE A",""],["ibiza","05-ibiza.mp3",150,"SIDE A",""],["saküra","06-sakura.mp3",170,"SIDE A","In progress · final touches"],["lo que pase","07-lo-que-pase.mp3",167,"SIDE A",""],["maybe","08-maybe.mp3",169,"SIDE A","In progress · recording now"],["i think we missed our chance.","09-i-think-we-missed-our-chance.mp3",123,"SIDE A",""],["de ti a mi interlude","10-de-ti-a-mi-interlude.mp3",118,"INTERLUDE",""],["dreamland","11-dreamland.mp3",145,"SIDE B",""],["zero sentimientos","12-zero-sentimientos.mp3",144,"SIDE B",""],["piensas en mi","13-piensas-en-mi.mp3",84,"SIDE B","In progress · new verse coming"],["tarde","14-tarde.mp3",179,"SIDE B",""],["si se fue","15-si-se-fue.mp3",164,"SIDE B",""],["lmk... (feat. Kiko el Crazy)","16-lmk.mp3",137,"SIDE B",""],["borracho","17-borracho.mp3",144,"SIDE B",""],["casa de tu pai","18-casa-de-tu-pai.mp3",160,"SIDE B",""],["claridad","19-claridad.mp3",151,"SIDE B",""]];
+const SIDES={"SIDE A":["Side A · Day","Casa de Campo"],"INTERLUDE":["Between the two sides","Interlude"],"SIDE B":["Side B · Night","Boca Chica"]};
+const fmt=s=>{s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")};
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const PLAY='<svg viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15l13-7.5z"/></svg>',PAUSE='<svg viewBox="0 0 24 24"><path fill="currentColor" d="M6 4h4.5v16H6zM13.5 4H18v16h-4.5z"/></svg>';
+const DL='<svg viewBox="0 0 16 16"><path d="M8 1.5v9M4 6.5l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const $=id=>document.getElementById(id);
+const list=$("list"),au=$("au"),dock=$("dock"),dT=$("dT"),dPP=$("dPP"),dBar=$("dBar"),dTime=$("dTime");
+let html="",last="";
+T.forEach((t,i)=>{if(t[3]!==last){last=t[3];const s=SIDES[t[3]];html+=`<div class="side-label mono"><span>${s[0]}</span><b>${s[1]}</b></div>`}
+  html+=`<div class="track" role="button" tabindex="0" data-i="${i}"><span class="track-num">${String(i+1).padStart(2,"0")}</span><span><span class="track-title">${esc(t[0])}${t[4]?'<span class="wip">'+t[4]+'</span>':''}</span><span class="pg"><b></b></span></span><span class="track-time">${fmt(t[2])}</span><span class="track-icon" aria-hidden="true">${PLAY}</span><a class="dl" href="${t[1]}" download="VENNO - ${esc(t[0]).replace(/[\\/:*?"<>|.]+$/,'').replace(/[\\/:*?"<>|]/g,'')} (demo).mp3" aria-label="Download ${esc(t[0])}" title="Download">${DL}</a></div>`});
+list.innerHTML=html;
+list.addEventListener("click",e=>{if(e.target.closest(".dl"))e.stopPropagation()},true);
+const rows=[...list.querySelectorAll(".track")].map(r=>({r,ic:r.querySelector(".track-icon"),bar:r.querySelector(".pg b"),t:r.querySelector(".track-time")}));
+let cur=-1,shown=-2,retry=0;
+
+const ui=()=>{const pl=cur>=0&&!au.paused,key=cur*2+(pl?1:0);if(key===shown)return;shown=key;
+  rows.forEach((o,i)=>{const on=i===cur,p=on&&pl;o.r.classList.toggle("on",on);o.r.setAttribute("aria-pressed",String(p));o.ic.innerHTML=p?PAUSE:PLAY;if(!on){o.bar.style.transform="scaleX(0)";o.t.textContent=fmt(T[i][2])}});
+  dock.hidden=cur<0;document.body.classList.toggle("playing",cur>=0);
+  if(cur>=0){dT.textContent=T[cur][0];dPP.innerHTML=pl?PAUSE:PLAY;dPP.setAttribute("aria-label",pl?"Pause":"Play")}else dBar.style.transform="scaleX(0)"};
+
+/* Lock screen, car and Bluetooth controls */
+const ms="mediaSession" in navigator?navigator.mediaSession:null;
+const abs=f=>new URL(f,location.href).href;
+const meta=i=>{if(!ms)return;try{ms.metadata=new MediaMetadata({title:T[i][0],artist:"VENNO",album:"Hoy Se Bebe, Mañana Vemo",artwork:[{src:abs("cover-512.jpg"),sizes:"512x512",type:"image/jpeg"}]})}catch(e){}};
+const pos=()=>{if(!ms||!ms.setPositionState)return;const d=au.duration;if(!isFinite(d)||d<=0)return;try{ms.setPositionState({duration:d,position:Math.min(Math.max(au.currentTime,0),d),playbackRate:au.playbackRate||1})}catch(e){}};
+const play=()=>{const p=au.play();if(p&&p.catch)p.catch(()=>{})};
+
+/* One audio element for the whole session so the car keeps one stream */
+const load=(i,auto=true)=>{cur=i;retry=0;au.src=T[i][1];au.load();meta(i);if(auto)play();ui()};
+const go=i=>{if(i===cur){au.paused?play():au.pause();return}load(i)};
+const next=()=>{if(cur<T.length-1)load(cur+1);else{au.pause();au.currentTime=0;cur=-1;ui();if(ms)ms.playbackState="none"}};
+const prev=()=>{if(cur<0)return load(0);if(au.currentTime>3||cur===0){au.currentTime=0;pos()}else load(cur-1)};
+
+if(ms){const h=(a,f)=>{try{ms.setActionHandler(a,f)}catch(e){}};
+  h("play",()=>{cur<0?load(0):play()});
+  h("pause",()=>au.pause());
+  h("stop",()=>au.pause());
+  h("nexttrack",()=>{cur<0?load(0):next()});
+  h("previoustrack",prev);
+  h("seekto",e=>{if(e.seekTime==null||!isFinite(au.duration))return;if(e.fastSeek&&au.fastSeek)au.fastSeek(e.seekTime);else au.currentTime=e.seekTime;pos()});
+  h("seekforward",e=>{au.currentTime=Math.min(au.duration||0,au.currentTime+(e&&e.seekOffset||10));pos()});
+  h("seekbackward",e=>{au.currentTime=Math.max(0,au.currentTime-(e&&e.seekOffset||10));pos()});}
+
+/* Pre-buffer the next song once the current one is ready, so track changes in the car don't stall */
+let warmed=-1;
+const warm=()=>{const n=cur+1;if(n>=T.length||warmed===n)return;warmed=n;fetch(T[n][1]).then(r=>r.blob()).catch(()=>{warmed=-1})};
+au.addEventListener("canplaythrough",warm);
+
+au.addEventListener("loadedmetadata",pos);au.addEventListener("durationchange",pos);au.addEventListener("seeked",pos);au.addEventListener("ratechange",pos);
+au.addEventListener("playing",()=>{retry=0;if(ms)ms.playbackState="playing";pos();ui()});
+au.addEventListener("play",()=>{if(ms)ms.playbackState="playing";ui()});
+au.addEventListener("pause",()=>{if(ms)ms.playbackState="paused";pos();ui()});
+au.addEventListener("ended",next);
+
+/* Recover from a dropped connection instead of going silent */
+const resume=(i,t)=>{au.src=T[i][1];au.load();const s=()=>{au.removeEventListener("loadedmetadata",s);try{au.currentTime=t}catch(e){}play()};au.addEventListener("loadedmetadata",s)};
+au.addEventListener("error",()=>{if(cur<0||retry>=3)return;retry++;const t=au.currentTime||0,i=cur;setTimeout(()=>{if(cur===i)resume(i,t)},800*retry)});
+let stallT;au.addEventListener("waiting",()=>{clearTimeout(stallT);const i=cur,t=au.currentTime;stallT=setTimeout(()=>{if(cur===i&&!au.paused&&Math.abs(au.currentTime-t)<.1&&au.readyState<3)resume(i,t)},8000)});
+au.addEventListener("playing",()=>clearTimeout(stallT));
+
+/* Progress: light work, skipped while the screen is off */
+au.addEventListener("timeupdate",()=>{if(cur<0||document.hidden)return;const o=rows[cur],d=isFinite(au.duration)&&au.duration>0?au.duration:T[cur][2],f=Math.min(1,au.currentTime/d);o.bar.style.transform=dBar.style.transform="scaleX("+f+")";dTime.textContent=fmt(au.currentTime)+" / "+fmt(d)});
+
+rows.forEach((o,i)=>{o.r.addEventListener("click",()=>go(i));o.r.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target===o.r){e.preventDefault();go(i)}})});
+document.querySelector(".dbar").addEventListener("click",e=>{if(cur<0||!isFinite(au.duration))return;const rc=e.currentTarget.getBoundingClientRect();au.currentTime=au.duration*Math.min(1,Math.max(0,(e.clientX-rc.left)/rc.width));pos()});
+dPP.addEventListener("click",()=>{if(cur>=0)go(cur)});
+$("dNext").addEventListener("click",()=>{if(cur>=0)next()});
+$("dPrev").addEventListener("click",prev);
+
+/* Stars: one loop only, paused when the screen is off */
+const c=$("stars"),x=c.getContext("2d");let S=[],W,H,raf=0;
+const rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+let lw=0;const size=()=>{if(innerWidth===lw&&S.length)return;lw=innerWidth;const d=Math.min(devicePixelRatio||1,1.5);W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);S=Array.from({length:Math.min(120,Math.round(W*H/14000))},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.2+.2,p:Math.random()*6.28,v:Math.random()*.12+.03}));if(rm)draw(0)};
+const draw=t=>{raf=0;x.clearRect(0,0,W,H);x.fillStyle="#e4e8ff";for(const s of S){x.globalAlpha=.2+.5*(.5+.5*Math.sin(t/900+s.p));x.beginPath();x.arc(s.x,s.y,s.r,0,6.28);x.fill();if(!rm){s.y-=s.v;if(s.y<-2){s.y=H+2;s.x=Math.random()*W}}}if(!rm&&!document.hidden)raf=requestAnimationFrame(draw)};
+const start=()=>{if(!rm&&!raf&&!document.hidden)raf=requestAnimationFrame(draw)};
+document.addEventListener("visibilitychange",()=>{if(document.hidden){cancelAnimationFrame(raf);raf=0}else{start();if(cur>=0){shown=-2;ui();pos()}}});
+size();addEventListener("resize",size);rm?draw(0):start();
+}
+</script>
+</body>
+</html>
