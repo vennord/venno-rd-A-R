@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#14141d">
+<title>VENNO × Paty Eito · Set Me Free Music</title>
+<style>
+/* VOICE: private invite, calm and sure
+   IDEA: the album's night: Casa de Campo by day into Boca Chica after dark
+   PICTURE: their illustration in the album world, still, over a slow night sky
+   COLOUR and TYPE: #14141d night, periwinkle #b0c8ff; Artico title, Georgia, mono labels
+   LAYOUT: reference measurements: 1260px wrap, .86/1.14 hero, flat track list, bottom dock */
+@font-face{font-family:Artico;src:url(../artico.woff) format('woff');font-display:swap}
+:root{color-scheme:dark;--accent:#e2c48a;--glow:#233965;--muted:#c5bdc5;--line:#ffffff26;--ink:#fff4ea;--bg:#14141d;--ember:#ff8a5c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 95% 0%,var(--glow),transparent 40rem),var(--bg);color:var(--ink);font:16px/1.5 Arial,sans-serif;-webkit-tap-highlight-color:transparent;overflow-x:clip}
+body.playing{padding-bottom:calc(83px + env(safe-area-inset-bottom))}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+h1,h2,p,figure{margin:0}.wrap{position:relative;z-index:1;width:min(1260px,92vw);margin:auto}
+.mono,.button,.track-time,.track-num{font:700 11px/1.3 ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.11em}.tag{color:var(--accent)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.sky{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.orb{position:absolute;border-radius:50%;will-change:transform;transform:translateZ(0)}
+.o1{width:60vmax;height:60vmax;left:-20vmax;top:-24vmax;background:radial-gradient(circle,rgba(60,80,170,.32),transparent 65%);animation:d1 28s ease-in-out infinite alternate}
+.o2{width:52vmax;height:52vmax;right:-20vmax;top:10vh;background:radial-gradient(circle,rgba(110,100,220,.24),transparent 65%);animation:d2 34s ease-in-out infinite alternate}
+.o3{width:44vmax;height:44vmax;left:18vw;bottom:-26vmax;background:radial-gradient(circle,rgba(255,122,77,.12),transparent 62%);animation:d3 24s ease-in-out infinite alternate}
+@keyframes d1{to{transform:translate(18vw,14vh) scale(1.15)}}
+@keyframes d2{to{transform:translate(-22vw,20vh) scale(.9)}}
+@keyframes d3{to{transform:translate(-16vw,-12vh) scale(1.2)}}
+#stars{position:absolute;inset:0;width:100%;height:100%}
+</style>
+<div class="sky" aria-hidden="true"><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><canvas id="stars"></canvas></div>
+
+<style>
+.mast{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0;padding-top:calc(22px + env(safe-area-inset-top));border-bottom:1px solid var(--line)}
+.mast svg{display:block;width:101px;height:auto}.mast p{text-align:right}
+@media(max-width:720px){.mast{padding:16px 0;padding-top:calc(16px + env(safe-area-inset-top))}.mast svg{width:82px}.mast p{font-size:9px}}
+</style>
+<header class="wrap mast"><a href="#" aria-label="VENNO"><svg aria-label="VENNO" role="img" viewBox="42 5 3578 734" xmlns="http://www.w3.org/2000/svg"><g fill="currentColor" transform="translate(0 720) scale(1 -1)"><path d="M42 696V0H370L698 696H659L370 110L81 696Z"/><path d="M120 696H627V520H302V432H572V265H302V176H627V0H120Z" transform="translate(740 0)"/><path d="M99 1V697H138L624 224V697H661V1Z" transform="translate(1480 0)"/><path d="M99 1V697H138L624 224V697H661V1Z" transform="translate(2220 0)"/><path d="M370 715Q449 715 515.5 676Q582 637 621 570Q660 503 660 425V271Q660 193 621 126Q582 59 515.5 20Q449 -19 370 -19Q291 -19 224.5 20Q158 59 119 126Q80 193 80 271V425Q80 503 119 570Q158 637 224.5 676Q291 715 370 715ZM370 155Q417 155 447 189Q477 223 477 271V426Q477 475 447 508Q417 541 370 541Q322 541 292 508Q262 475 262 426V271Q262 223 292 189Q322 155 370 155Z" transform="translate(2960 0)"/></g></svg></a><p class="mono">Hoy Se Bebe, Mañana Vemo<br><span class="tag">A private listening</span></p></header>
+
+<main class="wrap">
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:clamp(24px,4vw,68px);align-items:center;padding:clamp(36px,5.4vw,80px) 0 42px}
+.hero h1{font:400 clamp(3.6rem,7vw,7.7rem)/.88 Artico,Arial,sans-serif;letter-spacing:-.08em;text-transform:lowercase;margin:12px 0 17px;overflow-wrap:anywhere}
+.hero .note{font-size:clamp(17px,1.6vw,21px);max-width:42ch}
+.concept{color:var(--muted);font-size:14px;margin:14px 0 21px;max-width:53ch}
+.button{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#161620;background:var(--accent);border:1px solid var(--accent);padding:12px 16px}
+.button:hover{background:var(--ink);border-color:var(--ink)}
+.art{position:relative;min-width:0}
+.art img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line)}
+.art figcaption{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 0;color:var(--muted);font-size:10px}
+@media(max-width:720px){.hero{display:flex;flex-direction:column;align-items:stretch;gap:20px;padding:26px 0 16px}.hero h1{font-size:clamp(3.2rem,12vw,5rem);margin:8px 0 12px}.concept{margin:11px 0 14px}.hero .note{font-size:16px}.art{order:-1}.art figcaption{padding:6px 0}}
+</style>
+<section class="hero" aria-labelledby="artist">
+ <div>
+  <p class="mono tag">VENNO × Set Me Free Music · For Paty Eito</p>
+  <h1 id="artist">Paty Eito</h1>
+  <p class="note"><strong>Paty, thank you for taking the time. It truly means a lot.</strong> I’ve been trying different sounds on this project, and we’re going for a distinct creative direction for the visuals. A lot of the songs have an upbeat rhythm and vibe, but the lyrics are darker. If I had to describe the songs in one word, it’d be contrast. The album starts in Casa de Campo during the day and ends up in Boca Chica at night.</p>
+  <p class="concept">These six songs are still works in progress, which makes right now the moment. If you hear an artist on any of them, I’d be truly grateful for your help connecting us for a feature, while everything is still open.</p>
+  <a href="#listen" class="button">Hear the demos <span aria-hidden="true">↓</span></a>
+ </div>
+ <figure class="art"><img src="../venno-room.jpg" alt="VENNO in the album world"><figcaption class="mono"><span>Hoy Se Bebe, Mañana Vemo</span></figcaption></figure>
+</section>
+
+<style>
+.listen{max-width:100%;padding:0 0 40px;scroll-margin-top:18px}
+.listen-head{display:flex;align-items:end;justify-content:space-between;gap:16px;padding:20px 0 13px;border-top:1px solid var(--line)}
+.listen h2{font:400 clamp(2rem,4vw,3.6rem)/1 Georgia,serif;letter-spacing:-.055em}
+.status{margin-bottom:14px;color:var(--muted);font-size:13px;max-width:86ch}
+.all{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--accent);border:1px solid var(--line);padding:10px 14px;white-space:nowrap}
+.all:hover{border-color:var(--accent)}
+.track-list{border-top:1px solid var(--line)}
+.track{display:grid;grid-template-columns:36px 1fr 51px 36px 36px;align-items:center;gap:9px;width:100%;padding:10px 9px;border-bottom:1px solid var(--line);cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.track:hover,.track.on{background:#ffffff0d}
+.track.on .track-title,.track.on .track-num{color:var(--accent)}
+.track-title{display:block;font-size:clamp(16px,2vw,21px);font-weight:700;line-height:1.17;overflow-wrap:anywhere}
+.track-num,.track-time{color:var(--muted)}
+.jp{font:500 .62em/1 "Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;letter-spacing:.18em;margin-left:.55em;opacity:.5;vertical-align:.12em}
+.track.pick{box-shadow:inset 2px 0 0 #b48cff8c;background:linear-gradient(90deg,#b48cff12,transparent 55%)}
+.track.pick .track-title{color:#efe6ff}
+.pg{display:block;height:2px;margin-top:7px;background:var(--line);overflow:hidden;visibility:hidden}
+.track.on .pg{visibility:visible}
+.pg b{display:block;height:100%;width:100%;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,var(--accent),var(--ember))}
+.track-icon,.dl{border:1px solid var(--line);border-radius:50%;width:33px;height:33px;display:grid;place-items:center;color:var(--accent);background:transparent;padding:0}
+.track-icon svg,.dl svg{width:13px;height:13px}
+.dl{color:var(--muted);text-decoration:none}.dl:hover{color:var(--ink);border-color:var(--accent)}
+.brand{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.brand p{color:var(--muted);font-size:14px;max-width:60ch}.brand a{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#161620;background:var(--accent);border:1px solid var(--accent);padding:12px 16px;white-space:nowrap}.brand a:hover{background:var(--ink);border-color:var(--ink)}
+.reply{margin-top:18px;font-size:14px}.reply .mono{display:block;margin-top:8px;color:var(--accent)}
+@media(max-width:720px){.listen-head{align-items:center}.all{padding:8px;font-size:9px}.track{grid-template-columns:23px 1fr 32px 32px;gap:7px;padding:9px 3px}.track-time{display:none}.track-icon,.dl{width:30px;height:30px}}
+</style>
+<section class="listen" id="listen" aria-labelledby="listen-heading">
+ <div class="listen-head"><h2 id="listen-heading">Song previews</h2><a class="all mono" href="VENNO-for-Paty-Eito.zip" download="VENNO for Paty Eito - demos.zip" target="_blank" rel="noopener">Download all ↓</a></div>
+ <p class="status">These demos are works in progress. We’re finishing production and recording, and <strong>Eddie Ortega will mix and master the album.</strong> His engineering credits include immersive mixes on Bad Bunny’s <i>X 100PRE</i> and <i>EL ÚLTIMO TOUR DEL MUNDO</i>, as well as work with Drake, J Balvin, Nicky Jam, Manuel Turizo, Anuel AA, Eladio Carrión, and Dei V.</p>
+ <div class="track-list" id="list"></div>
+ <p class="reply">Every song here is yours to download. If one resonates, or an artist comes to mind, let me know and I’ll send everything you need.<span class="mono">— Roberto</span></p>
+ <div class="brand sheet"><p><strong>The full A&amp;R sheet</strong>The whole album, the rollout, the team, and everything that’s already built, in one place.</p><a class="mono" href="https://vennord.github.io/venno-rd-A-R/" target="_blank" rel="noopener">Open the A&amp;R sheet <span aria-hidden="true">↗</span></a></div>
+ <div class="brand"><p>Want to see the visual direction? The brand book has the full look and feel for the album.</p><a class="mono" href="https://yocaptainjoe.github.io/venno-brand-book/#intro" target="_blank" rel="noopener">View brand book <span aria-hidden="true">↗</span></a></div>
+</section>
+</main>
+
+<style>
+.dock{position:fixed;z-index:5;bottom:0;left:0;right:0;background:#14141dfa;border-top:1px solid var(--line);min-height:69px;padding:10px 4vw;padding-bottom:calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:10px}
+.dock[hidden]{display:none}
+.now{display:grid;gap:2px;min-width:0}.now strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ctl{display:flex;align-items:center;gap:8px;flex:none}
+.ctl button{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:transparent;display:grid;place-items:center;padding:0;color:var(--ink)}
+.ctl button.pp{width:44px;height:44px;background:var(--accent);border-color:var(--accent);color:#161620}
+.ctl svg{width:15px;height:15px}
+.dock .t{color:var(--muted);font:700 11px ui-monospace,Menlo,monospace;letter-spacing:.06em;white-space:nowrap}
+.dbar{position:absolute;left:0;right:0;top:-1px;height:2px;cursor:pointer}
+.dbar::before{content:"";position:absolute;inset:-8px 0}
+.dbar b{display:block;height:100%;width:100%;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,var(--accent),var(--ember))}
+@media(max-width:720px){.now strong{font-size:12px}.dock .t{display:none}}
+.sheet{margin-top:40px;padding:26px 0;border-top:1px solid #e2c48a66;border-bottom:1px solid #e2c48a66}.sheet p{max-width:46ch}.sheet strong{color:var(--accent);display:block;font-size:1.15em;margin-bottom:6px}.brand.sheet+.brand{margin-top:0;border-top:0}
+</style>
+<div class="dock" id="dock" hidden>
+ <div class="dbar"><b id="dBar"></b></div>
+ <div class="now" aria-live="polite"><small class="tag mono">Now playing</small><strong id="dT"></strong></div>
+ <div class="ctl">
+  <span class="t" id="dTime"></span>
+  <button id="dPrev" aria-label="Previous"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+  <button id="dPP" class="pp" aria-label="Pause"></button>
+  <button id="dNext" aria-label="Next"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+ </div>
+</div>
+
+<audio id="au" preload="metadata" playsinline></audio>
+<script>
+{
+const T=[["ibiza","../05-ibiza.mp3",179],["saküra","../06-sakura.mp3",170],["i think we missed our chance.","i-think-we-missed-our-chance.mp3",123],["ahora le da","../04-ahora-le-da.mp3",125],["piensas en mi","../13-piensas-en-mi.mp3",84],["casa de tu pai","../18-casa-de-tu-pai.mp3",160]];
+const fmt=s=>{s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")};
+const PLAY='<svg viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15l13-7.5z"/></svg>',PAUSE='<svg viewBox="0 0 24 24"><path fill="currentColor" d="M6 4h4.5v16H6zM13.5 4H18v16h-4.5z"/></svg>';
+const DL='<svg viewBox="0 0 16 16"><path d="M8 1.5v9M4 6.5l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const $=id=>document.getElementById(id);
+const list=$("list"),au=$("au"),dock=$("dock"),dT=$("dT"),dPP=$("dPP"),dBar=$("dBar"),dTime=$("dTime");
+list.innerHTML=T.map((t,i)=>`<div class="track${t[4]?" pick":""}" role="button" tabindex="0" data-i="${i}"><span class="track-num">${String(i+1).padStart(2,"0")}</span><span><span class="track-title">${t[0]}${t[3]?`<span class="jp" lang="ja">${t[3]}</span>`:""}</span><span class="pg"><b></b></span></span><span class="track-time">${fmt(t[2])}</span><span class="track-icon" aria-hidden="true">${PLAY}</span><a class="dl" href="${t[1]}" download="VENNO - ${t[0]} (demo).mp3" target="_blank" rel="noopener" aria-label="Download ${t[0]}" title="Download">${DL}</a></div>`).join("");
+list.addEventListener("click",e=>{if(e.target.closest(".dl"))e.stopPropagation()},true);
+const rows=[...list.children].map(r=>({r,ic:r.querySelector(".track-icon"),bar:r.querySelector(".pg b"),t:r.querySelector(".track-time")}));
+let cur=-1,shown=-2,retry=0;
+
+const ui=()=>{const pl=cur>=0&&!au.paused,key=cur*2+(pl?1:0);if(key===shown)return;shown=key;
+  rows.forEach((o,i)=>{const on=i===cur,p=on&&pl;o.r.classList.toggle("on",on);o.r.setAttribute("aria-pressed",String(p));o.ic.innerHTML=p?PAUSE:PLAY;if(!on){o.bar.style.transform="scaleX(0)";o.t.textContent=fmt(T[i][2])}});
+  dock.hidden=cur<0;document.body.classList.toggle("playing",cur>=0);
+  if(cur>=0){dT.textContent=T[cur][0];dPP.innerHTML=pl?PAUSE:PLAY;dPP.setAttribute("aria-label",pl?"Pause":"Play")}else dBar.style.transform="scaleX(0)"};
+
+/* Lock screen / car / Bluetooth */
+const ms="mediaSession" in navigator?navigator.mediaSession:null;
+const art=f=>new URL(f,location.href).href;
+const meta=i=>{if(!ms)return;try{ms.metadata=new MediaMetadata({title:T[i][0],artist:"VENNO",album:"Hoy Se Bebe, Mañana Vemo",artwork:[{src:art("../cover-512.jpg"),sizes:"512x512",type:"image/jpeg"},{src:art("../venno-room.jpg"),sizes:"989x553",type:"image/jpeg"}]})}catch(e){}};
+const pos=()=>{if(!ms||!ms.setPositionState)return;const d=au.duration;if(!isFinite(d)||d<=0)return;try{ms.setPositionState({duration:d,position:Math.min(Math.max(au.currentTime,0),d),playbackRate:au.playbackRate||1})}catch(e){}};
+const play=()=>{const p=au.play();if(p&&p.catch)p.catch(()=>{})};
+
+/* One audio element for the whole session so the car keeps one stream */
+const load=(i,auto=true)=>{cur=i;retry=0;au.src=T[i][1];au.load();meta(i);if(auto)play();ui()};
+const go=i=>{if(i===cur){au.paused?play():au.pause();return}load(i)};
+const next=()=>{if(cur<T.length-1)load(cur+1);else{au.pause();au.currentTime=0;cur=-1;ui();if(ms)ms.playbackState="none"}};
+const prev=()=>{if(cur<0)return load(0);if(au.currentTime>3||cur===0){au.currentTime=0;pos()}else load(cur-1)};
+
+if(ms){const h=(a,f)=>{try{ms.setActionHandler(a,f)}catch(e){}};
+  h("play",()=>{cur<0?load(0):play()});
+  h("pause",()=>au.pause());
+  h("stop",()=>au.pause());
+  h("nexttrack",()=>{cur<0?load(0):next()});
+  h("previoustrack",prev);
+  h("seekto",e=>{if(e.seekTime==null||!isFinite(au.duration))return;if(e.fastSeek&&au.fastSeek)au.fastSeek(e.seekTime);else au.currentTime=e.seekTime;pos()});
+  h("seekforward",e=>{au.currentTime=Math.min(au.duration||0,au.currentTime+(e&&e.seekOffset||10));pos()});
+  h("seekbackward",e=>{au.currentTime=Math.max(0,au.currentTime-(e&&e.seekOffset||10));pos()});}
+
+/* Warm the next song only after the current one is buffered */
+let warmed=-1;
+const warm=()=>{const n=cur+1;if(n>=T.length||warmed===n)return;warmed=n;fetch(T[n][1]).then(r=>r.blob()).catch(()=>{warmed=-1})};
+au.addEventListener("canplaythrough",warm);
+
+au.addEventListener("loadedmetadata",pos);au.addEventListener("durationchange",pos);au.addEventListener("seeked",pos);au.addEventListener("ratechange",pos);
+au.addEventListener("playing",()=>{retry=0;if(ms)ms.playbackState="playing";pos();ui()});
+au.addEventListener("play",()=>{if(ms)ms.playbackState="playing";ui()});
+au.addEventListener("pause",()=>{if(ms)ms.playbackState="paused";pos();ui()});
+au.addEventListener("ended",next);
+
+/* Recover from a dropped connection instead of going silent */
+const resume=(i,t)=>{au.src=T[i][1];au.load();const s=()=>{au.removeEventListener("loadedmetadata",s);try{au.currentTime=t}catch(e){}play()};au.addEventListener("loadedmetadata",s)};
+au.addEventListener("error",()=>{if(cur<0||retry>=3)return;retry++;const t=au.currentTime||0,i=cur;setTimeout(()=>{if(cur===i)resume(i,t)},800*retry)});
+let stallT;au.addEventListener("waiting",()=>{clearTimeout(stallT);const i=cur,t=au.currentTime;stallT=setTimeout(()=>{if(cur===i&&!au.paused&&Math.abs(au.currentTime-t)<.1&&au.readyState<3)resume(i,t)},8000)});
+au.addEventListener("playing",()=>clearTimeout(stallT));
+
+/* Progress: light work, skipped while the screen is off */
+au.addEventListener("timeupdate",()=>{if(cur<0||document.hidden)return;const o=rows[cur],d=isFinite(au.duration)&&au.duration>0?au.duration:T[cur][2],f=Math.min(1,au.currentTime/d);o.bar.style.transform=dBar.style.transform="scaleX("+f+")";dTime.textContent=fmt(au.currentTime)+" / "+fmt(d)});
+
+rows.forEach((o,i)=>{o.r.addEventListener("click",()=>go(i));o.r.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target===o.r){e.preventDefault();go(i)}})});
+document.querySelector(".dbar").addEventListener("click",e=>{if(cur<0||!isFinite(au.duration))return;const rc=e.currentTarget.getBoundingClientRect();au.currentTime=au.duration*Math.min(1,Math.max(0,(e.clientX-rc.left)/rc.width));pos()});
+dPP.addEventListener("click",()=>{if(cur>=0)go(cur)});
+$("dNext").addEventListener("click",()=>{if(cur>=0)next()});
+$("dPrev").addEventListener("click",prev);
+
+/* Stars: one loop only, paused when the screen is off */
+const c=$("stars"),x=c.getContext("2d");let S=[],W,H,raf=0;
+const rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+let lw=0;const size=()=>{if(innerWidth===lw&&S.length)return;lw=innerWidth;const d=Math.min(devicePixelRatio||1,1.5);W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;x.setTransform(d,0,0,d,0,0);S=Array.from({length:Math.min(120,Math.round(W*H/14000))},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.2+.2,p:Math.random()*6.28,v:Math.random()*.12+.03}));if(rm)draw(0)};
+const draw=t=>{raf=0;x.clearRect(0,0,W,H);x.fillStyle="#e4e8ff";for(const s of S){x.globalAlpha=.2+.5*(.5+.5*Math.sin(t/900+s.p));x.beginPath();x.arc(s.x,s.y,s.r,0,6.28);x.fill();if(!rm){s.y-=s.v;if(s.y<-2){s.y=H+2;s.x=Math.random()*W}}}if(!rm&&!document.hidden)raf=requestAnimationFrame(draw)};
+const start=()=>{if(!rm&&!raf&&!document.hidden)raf=requestAnimationFrame(draw)};
+document.addEventListener("visibilitychange",()=>{if(document.hidden){cancelAnimationFrame(raf);raf=0}else{start();if(cur>=0){shown=-2;ui();pos()}}});
+size();addEventListener("resize",size);rm?draw(0):start();
+}
+</script>
+</body>
+</html>
