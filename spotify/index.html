@@ -51,6 +51,7 @@ h1,h2,h3,p,figure,ul{margin:0}ul{padding:0;list-style:none}.wrap{position:relati
 .button.ghost{background:transparent;color:var(--accent);border-color:var(--line)}.button.ghost:hover{border-color:var(--accent);background:transparent}
 .art{position:relative;min-width:0}
 .art img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line)}
+.frame{position:relative;display:block}.frame::after{content:"";position:absolute;inset:12px;border:1px solid rgba(255,255,255,.78);pointer-events:none;transition:inset .6s ease,border-color .6s ease}.art:hover .frame::after{inset:8px;border-color:#fff}@media(max-width:720px){.frame::after{inset:8px}}
 .art figcaption{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 0;color:var(--muted);font-size:10px}
 @media(max-width:720px){.hero{display:flex;flex-direction:column;align-items:stretch;gap:20px;padding:26px 0 16px}.hero h1{font-size:clamp(2.9rem,12vw,4.6rem);margin:8px 0 12px}.concept{margin:11px 0 14px}.hero .note{font-size:16px}.art{order:-1}.art figcaption{padding:6px 0}}
 
@@ -193,7 +194,7 @@ background:radial-gradient(120% 100% at 50% 0%,rgba(29,185,84,.20),transparent 7
   <p class="concept">I’m fully independent, I own 100% of my masters, and I paid for this album myself. I’m not here with a demo and a dream. I’m here with a finished project, looking for the right partner to take it further.</p>
   <div class="btns"><a href="#listen" class="button">Hear the album <span aria-hidden="true">↓</span></a><a href="#proof" class="button ghost">The proof <span aria-hidden="true">↓</span></a></div>
  </div>
- <figure class="art"><img src="../venno-room.jpg" alt="VENNO sitting on the edge of a bed in a sea-facing room at dusk" width="1600" height="893"><figcaption class="mono"><span>Madrugada · the perfect moment</span><span>VENNO</span></figcaption></figure>
+ <figure class="art"><span class="frame"><img src="../venno-room.jpg" alt="VENNO sitting on the edge of a bed in a sea-facing room at dusk" width="1600" height="893"></span><figcaption class="mono"><span>Madrugada · the perfect moment</span><span>VENNO</span></figcaption></figure>
 </section>
 
 <section class="sec" id="proof" aria-labelledby="proof-h">

@@ -55,6 +55,7 @@ h1,h2,p,figure{margin:0}.wrap{position:relative;z-index:1;width:min(1260px,92vw)
 .button:hover{background:var(--ink);border-color:var(--ink)}
 .art{position:relative;min-width:0}
 .art img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line)}
+.frame{position:relative;display:block}.frame::after{content:"";position:absolute;inset:12px;border:1px solid rgba(255,255,255,.78);pointer-events:none;transition:inset .6s ease,border-color .6s ease}.art:hover .frame::after{inset:8px;border-color:#fff}@media(max-width:720px){.frame::after{inset:8px}}
 .art figcaption{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 0;color:var(--muted);font-size:10px}
 @media(max-width:720px){.hero{display:flex;flex-direction:column;align-items:stretch;gap:20px;padding:26px 0 16px}.hero h1{font-size:clamp(3.2rem,12vw,5rem);margin:8px 0 12px}.concept{margin:11px 0 14px}.hero .note{font-size:16px}.art{order:-1}.art figcaption{padding:6px 0}}
 </style>
@@ -66,7 +67,7 @@ h1,h2,p,figure{margin:0}.wrap{position:relative;z-index:1;width:min(1260px,92vw)
   <p class="concept">These six songs are still works in progress, which makes right now the moment. If you hear an artist on any of them, I’d be truly grateful for your help connecting us for a feature, while everything is still open.</p>
   <a href="#listen" class="button">Hear the demos <span aria-hidden="true">↓</span></a>
  </div>
- <figure class="art"><img src="../venno-room.jpg" alt="VENNO in the album world"><figcaption class="mono"><span>Hoy Se Bebe, Mañana Vemo</span></figcaption></figure>
+ <figure class="art"><span class="frame"><img src="../venno-room.jpg" alt="VENNO in the album world"></span><figcaption class="mono"><span>Hoy Se Bebe, Mañana Vemo</span></figcaption></figure>
 </section>
 
 <style>
