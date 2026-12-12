@@ -110,7 +110,7 @@ h1,h2,h3,p,figure,ul{margin:0}ul{padding:0;list-style:none}.wrap{position:relati
 .side-label{display:flex;justify-content:space-between;gap:12px;padding:18px 9px 8px;color:var(--muted)}
 .side-label b{color:var(--ink);font:400 22px/1 Georgia,serif;letter-spacing:-.03em;text-transform:none}
 .track-list{border-top:1px solid var(--line)}
-.track{display:grid;grid-template-columns:36px 1fr 51px 36px 36px;align-items:center;gap:9px;width:100%;padding:10px 9px;border-bottom:1px solid var(--line);cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.track{display:grid;grid-template-columns:36px 1fr 51px 36px;align-items:center;gap:9px;width:100%;padding:10px 9px;border-bottom:1px solid var(--line);cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:manipulation}
 .track:hover,.track.on{background:#ffffff0d}
 .track.on .track-title,.track.on .track-num{color:var(--accent)}
 .track-title{display:block;font-size:clamp(16px,2vw,21px);font-weight:700;line-height:1.17;overflow-wrap:anywhere}
@@ -124,7 +124,7 @@ h1,h2,h3,p,figure,ul{margin:0}ul{padding:0;list-style:none}.wrap{position:relati
 .dl{color:var(--muted);text-decoration:none}.dl:hover{color:var(--ink);border-color:var(--accent)}
 .brand{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.brand p{color:var(--muted);font-size:14px;max-width:60ch}.brand a{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#161620;background:var(--accent);border:1px solid var(--accent);padding:12px 16px;white-space:nowrap}.brand a:hover{background:var(--ink);border-color:var(--ink)}
 .reply{margin:18px 0 50px;font-size:14px}.reply .mono{display:block;margin-top:8px;color:var(--accent)}
-@media(max-width:720px){.sec-head{flex-direction:column;align-items:flex-start}.all{padding:8px;font-size:9px}.track{grid-template-columns:23px 1fr 32px 32px;gap:7px;padding:9px 3px}.track-time{display:none}.track-icon,.dl{width:30px;height:30px}}
+@media(max-width:720px){.sec-head{flex-direction:column;align-items:flex-start}.all{padding:8px;font-size:9px}.track{grid-template-columns:23px 1fr 32px;gap:7px;padding:9px 3px}.track-time{display:none}.track-icon,.dl{width:30px;height:30px}}
 
 .dock{position:fixed;z-index:5;bottom:0;left:0;right:0;background:#14141dfa;border-top:1px solid var(--line);min-height:69px;padding:10px 4vw;padding-bottom:calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:10px}
 .dock[hidden]{display:none}
@@ -273,7 +273,7 @@ background:radial-gradient(120% 100% at 50% 0%,rgba(29,185,84,.20),transparent 7
 </section>
 
 <section class="sec" id="listen" aria-labelledby="listen-h">
- <div class="sec-head"><h2 id="listen-h">The album, in order.</h2><div class="all-row"><a class="all mono" href="../VENNO-Madrugada-demos.zip" download>Madrugada ↓</a><a class="all mono" href="../VENNO-Primera-Luz-demos.zip" download>Primera Luz ↓</a></div></div>
+ <div class="sec-head"><h2 id="listen-h">The album, in order.</h2></div>
  <p class="status"><b>We’re in the demo stage, which makes right now the time to get involved.</b> If you see the right artist on one of these records, this is the window to bring them in, before anything is locked. These are demos and works in progress, not final masters. Songs marked <span class="wip-key">in progress</span> are being finished now. Tap any song and the album keeps playing in order. It works on your lock screen, in the car and over Bluetooth, and the arrow downloads any track.</p>
  <div class="track-list" id="list"></div>
  <div class="brand"><p>Want to see the visual direction? The brand book has the full look and feel of the album.</p><a class="mono" href="https://yocaptainjoe.github.io/venno-brand-book/#intro" target="_blank" rel="noopener">View brand book <span aria-hidden="true">↗</span></a></div>
@@ -301,7 +301,7 @@ background:radial-gradient(120% 100% at 50% 0%,rgba(29,185,84,.20),transparent 7
  </div>
 </div>
 
-<audio id="au" preload="metadata" playsinline></audio>
+<audio id="au" preload="metadata" playsinline controlslist="nodownload" oncontextmenu="return false"></audio>
 <script>
 {
 /* [title, file, seconds, side, note] */
@@ -322,7 +322,7 @@ const $=id=>document.getElementById(id);
 const list=$("list"),au=$("au"),dock=$("dock"),dT=$("dT"),dPP=$("dPP"),dBar=$("dBar"),dTime=$("dTime");
 let html="",last="";
 T.forEach((t,i)=>{if(t[3]!==last){last=t[3];const s=SIDES[t[3]];html+=`<div class="side-label mono"><span>${s[0]}</span><b>${s[1]}</b></div>`}
-  html+=`<div class="track" role="button" tabindex="0" data-i="${i}"><span class="track-num">${String(i+1).padStart(2,"0")}</span><span><span class="track-title">${esc(t[0])}${t[4]?'<span class="wip">'+t[4]+'</span>':''}</span>${t[5]?'<span class="wnote">'+esc(t[5])+'</span>':''}<span class="pg"><b></b></span></span><span class="track-time">${fmt(t[2])}</span><span class="track-icon" aria-hidden="true">${PLAY}</span><a class="dl" href="${t[1]}" download="VENNO - ${esc(t[0]).replace(/[\\/:*?"<>|.]+$/,'').replace(/[\\/:*?"<>|]/g,'')} (demo).mp3" aria-label="Download ${esc(t[0])}" title="Download">${DL}</a></div>`});
+  html+=`<div class="track" role="button" tabindex="0" data-i="${i}"><span class="track-num">${String(i+1).padStart(2,"0")}</span><span><span class="track-title">${esc(t[0])}${t[4]?'<span class="wip">'+t[4]+'</span>':''}</span>${t[5]?'<span class="wnote">'+esc(t[5])+'</span>':''}<span class="pg"><b></b></span></span><span class="track-time">${fmt(t[2])}</span><span class="track-icon" aria-hidden="true">${PLAY}</span></div>`});
 list.innerHTML=html;
 list.addEventListener("click",e=>{if(e.target.closest(".dl"))e.stopPropagation()},true);
 const rows=[...list.querySelectorAll(".track")].map(r=>({r,ic:r.querySelector(".track-icon"),bar:r.querySelector(".pg b"),t:r.querySelector(".track-time")}));
@@ -392,5 +392,6 @@ document.addEventListener("visibilitychange",()=>{if(document.hidden){cancelAnim
 size();addEventListener("resize",size);rm?draw(0):start();
 }
 </script>
+<script id="nodl">document.addEventListener("contextmenu",e=>{if(e.target.closest("audio,.track,#list,.track-list"))e.preventDefault()});</script>
 </body>
 </html>

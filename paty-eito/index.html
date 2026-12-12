@@ -77,7 +77,7 @@ h1,h2,p,figure{margin:0}.wrap{position:relative;z-index:1;width:min(1260px,92vw)
 .all{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--accent);border:1px solid var(--line);padding:10px 14px;white-space:nowrap}
 .all:hover{border-color:var(--accent)}
 .track-list{border-top:1px solid var(--line)}
-.track{display:grid;grid-template-columns:36px 1fr 51px 36px 36px;align-items:center;gap:9px;width:100%;padding:10px 9px;border-bottom:1px solid var(--line);cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.track{display:grid;grid-template-columns:36px 1fr 51px 36px;align-items:center;gap:9px;width:100%;padding:10px 9px;border-bottom:1px solid var(--line);cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:manipulation}
 .track:hover,.track.on{background:#ffffff0d}
 .track.on .track-title,.track.on .track-num{color:var(--accent)}
 .track-title{display:block;font-size:clamp(16px,2vw,21px);font-weight:700;line-height:1.17;overflow-wrap:anywhere}
@@ -93,13 +93,13 @@ h1,h2,p,figure{margin:0}.wrap{position:relative;z-index:1;width:min(1260px,92vw)
 .dl{color:var(--muted);text-decoration:none}.dl:hover{color:var(--ink);border-color:var(--accent)}
 .brand{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.brand p{color:var(--muted);font-size:14px;max-width:60ch}.brand a{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#161620;background:var(--accent);border:1px solid var(--accent);padding:12px 16px;white-space:nowrap}.brand a:hover{background:var(--ink);border-color:var(--ink)}
 .reply{margin-top:18px;font-size:14px}.reply .mono{display:block;margin-top:8px;color:var(--accent)}
-@media(max-width:720px){.listen-head{align-items:center}.all{padding:8px;font-size:9px}.track{grid-template-columns:23px 1fr 32px 32px;gap:7px;padding:9px 3px}.track-time{display:none}.track-icon,.dl{width:30px;height:30px}}
+@media(max-width:720px){.listen-head{align-items:center}.all{padding:8px;font-size:9px}.track{grid-template-columns:23px 1fr 32px;gap:7px;padding:9px 3px}.track-time{display:none}.track-icon,.dl{width:30px;height:30px}}
 </style>
 <section class="listen" id="listen" aria-labelledby="listen-heading">
- <div class="listen-head"><h2 id="listen-heading">Song previews</h2><a class="all mono" href="VENNO-for-Paty-Eito.zip" download="VENNO for Paty Eito - demos.zip" target="_blank" rel="noopener">Download all ↓</a></div>
+ <div class="listen-head"><h2 id="listen-heading">Song previews</h2></div>
  <p class="status">These demos are works in progress. We’re finishing production and recording, and <strong>Eddie Ortega will mix and master the album.</strong> His engineering credits include immersive mixes on Bad Bunny’s <i>X 100PRE</i> and <i>EL ÚLTIMO TOUR DEL MUNDO</i>, as well as work with Drake, J Balvin, Nicky Jam, Manuel Turizo, Anuel AA, Eladio Carrión, and Dei V.</p>
  <div class="track-list" id="list"></div>
- <p class="reply">Every song here is yours to download. If one resonates, or an artist comes to mind, let me know and I’ll send everything you need.<span class="mono">— Roberto</span></p>
+ <p class="reply">If one of these resonates, or an artist comes to mind, let me know and I’ll send everything you need.<span class="mono">— Roberto</span></p>
  <div class="brand sheet"><p><strong>The full A&amp;R sheet</strong>The whole album, the rollout, the team, and everything that’s already built, in one place.</p><a class="mono" href="https://vennord.github.io/venno-rd-A-R/" target="_blank" rel="noopener">Open the A&amp;R sheet <span aria-hidden="true">↗</span></a></div>
  <div class="brand"><p>Want to see the visual direction? The brand book has the full look and feel for the album.</p><a class="mono" href="https://yocaptainjoe.github.io/venno-brand-book/#intro" target="_blank" rel="noopener">View brand book <span aria-hidden="true">↗</span></a></div>
 </section>
@@ -131,7 +131,7 @@ h1,h2,p,figure{margin:0}.wrap{position:relative;z-index:1;width:min(1260px,92vw)
  </div>
 </div>
 
-<audio id="au" preload="metadata" playsinline></audio>
+<audio id="au" preload="metadata" playsinline controlslist="nodownload" oncontextmenu="return false"></audio>
 <script>
 {
 const T=[["ibiza","../05-ibiza.mp3",179],["saküra","../06-sakura.mp3",170],["i think we missed our chance.","i-think-we-missed-our-chance.mp3",123],["ahora le da","../04-ahora-le-da.mp3",125],["piensas en mi","../13-piensas-en-mi.mp3",84],["casa de tu pai","../18-casa-de-tu-pai.mp3",160]];
@@ -140,7 +140,7 @@ const PLAY='<svg viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15l13-7
 const DL='<svg viewBox="0 0 16 16"><path d="M8 1.5v9M4 6.5l4 4 4-4M2 14h12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const $=id=>document.getElementById(id);
 const list=$("list"),au=$("au"),dock=$("dock"),dT=$("dT"),dPP=$("dPP"),dBar=$("dBar"),dTime=$("dTime");
-list.innerHTML=T.map((t,i)=>`<div class="track${t[4]?" pick":""}" role="button" tabindex="0" data-i="${i}"><span class="track-num">${String(i+1).padStart(2,"0")}</span><span><span class="track-title">${t[0]}${t[3]?`<span class="jp" lang="ja">${t[3]}</span>`:""}</span><span class="pg"><b></b></span></span><span class="track-time">${fmt(t[2])}</span><span class="track-icon" aria-hidden="true">${PLAY}</span><a class="dl" href="${t[1]}" download="VENNO - ${t[0]} (demo).mp3" target="_blank" rel="noopener" aria-label="Download ${t[0]}" title="Download">${DL}</a></div>`).join("");
+list.innerHTML=T.map((t,i)=>`<div class="track${t[4]?" pick":""}" role="button" tabindex="0" data-i="${i}"><span class="track-num">${String(i+1).padStart(2,"0")}</span><span><span class="track-title">${t[0]}${t[3]?`<span class="jp" lang="ja">${t[3]}</span>`:""}</span><span class="pg"><b></b></span></span><span class="track-time">${fmt(t[2])}</span><span class="track-icon" aria-hidden="true">${PLAY}</span></div>`).join("");
 list.addEventListener("click",e=>{if(e.target.closest(".dl"))e.stopPropagation()},true);
 const rows=[...list.children].map(r=>({r,ic:r.querySelector(".track-icon"),bar:r.querySelector(".pg b"),t:r.querySelector(".track-time")}));
 let cur=-1,shown=-2,retry=0;
@@ -209,5 +209,6 @@ document.addEventListener("visibilitychange",()=>{if(document.hidden){cancelAnim
 size();addEventListener("resize",size);rm?draw(0):start();
 }
 </script>
+<script id="nodl">document.addEventListener("contextmenu",e=>{if(e.target.closest("audio,.track,#list,.track-list"))e.preventDefault()});</script>
 </body>
 </html>
