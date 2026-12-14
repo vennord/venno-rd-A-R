@@ -174,6 +174,16 @@ h1,h2,h3,p,figure,ul{margin:0}ul{padding:0;list-style:none}.wrap{position:relati
 .stats div{padding:14px 14px 14px 0;border-bottom:1px solid var(--line)}.stats b{display:block;font:400 clamp(1.3rem,2.2vw,1.8rem)/1.05 Georgia,serif;margin-top:4px}.stats .mono{color:var(--muted);font-size:10px}
 @media(max-width:860px){.proof{grid-template-columns:1fr}.photo img{aspect-ratio:1}}
 @media(max-width:720px){.row{grid-template-columns:44px 1fr auto;gap:10px;padding:10px 12px}.row .pos{font-size:24px}.row .who b{font-size:17px}}
+.inhouse{margin:-4px 0 22px;padding:20px 22px;border:1px solid #b48cff66;background:linear-gradient(135deg,#b48cff22,#b48cff08 70%)}
+.inhouse p{font:400 clamp(1.35rem,2.6vw,2rem)/1.15 Georgia,serif;letter-spacing:-.03em;margin:8px 0 8px;max-width:30ch;color:var(--ink)}
+.inhouse b{display:block;font-size:15px;color:#d9c8ff;font-weight:600}
+.chap{display:grid;grid-template-columns:minmax(220px,1fr) 3fr;gap:24px;align-items:start;padding:22px 0;border-top:1px solid var(--line)}
+.chap-copy{position:sticky;top:80px}.chap-copy h3{font:400 clamp(2rem,4vw,3.2rem)/1 Georgia,serif;letter-spacing:-.04em;margin:8px 0 10px}.chap-copy p{font-size:15px;color:var(--muted);max-width:32ch}
+.reel{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.reel figure{margin:0}.reel img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.reel figcaption{font-size:13px;line-height:1.35;color:var(--muted);padding-top:8px}.reel figcaption .mono{display:block;color:var(--accent);margin-bottom:3px}
+.chap.luz .reel img{filter:saturate(1.05)}
+@media(max-width:860px){.chap{grid-template-columns:1fr;gap:14px}.chap-copy{position:static}.reel{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
@@ -231,11 +241,11 @@ h1,h2,h3,p,figure,ul{margin:0}ul{padding:0;list-style:none}.wrap{position:relati
  </div>
 
  <div class="want-you">
+  <div class="inhouse"><span class="mono tag">Made in house</span><p>I produced this album basically by myself, with just one other person on the VENNO team: Justin Claramonte.</p><b>We do everything ourselves, in house: the beats, the production and the mixes.</b></div>
   <span class="mono tag">What’s already built</span>
   <h3>You’re not starting from zero.</h3>
   <ul>
    <li><b>The album:</b> 18 songs, sequenced into two sides: Madrugada and Primera Luz. A few are still being finished, and each one is marked in the tracklist.</li>
-   <li><b>Made in house:</b> I produced this album basically by myself, with just one other person from the VENNO team. We do everything ourselves, from the beats to the mixes.</li>
    <li><b>Mastering:</b> Eddie Ortega, whose credits include immersive mixes on Bad Bunny’s <i>X 100PRE</i> and <i>EL ÚLTIMO TOUR DEL MUNDO</i>, plus Drake, J Balvin, Nicky Jam, Anuel AA and Eladio Carrión.</li>
    <li><b>The rollout:</b> first single in February 2027, a second single in March, and the album in April.</li>
    <li><b>The visuals:</b> a full 1990s-anime visual world, music videos and a short film shot in the Dominican Republic, and a 4K documentary on the making of the album.</li>
@@ -271,6 +281,28 @@ h1,h2,h3,p,figure,ul{margin:0}ul{padding:0;list-style:none}.wrap{position:relati
  </div>
 </section>
 
+<section class="sec story" id="story" aria-labelledby="story-h">
+ <div class="sec-head"><h2 id="story-h">The story, in two places.</h2><span class="mono tag">03 · The world we’re shooting</span></div>
+ <article class="chap">
+  <div class="chap-copy"><span class="mono tag">Madrugada · Casa de Campo</span><h3>Madrugada.</h3><p>Covering heartbreak with freedom. The night that turns into a perfect moment you never want to leave.</p></div>
+  <div class="reel">
+   <figure><img src="a1.jpg" alt="Beach club with closed umbrellas at dusk" loading="lazy"><figcaption><span class="mono">01</span>The beach club closes, and nobody wants to leave.</figcaption></figure>
+   <figure><img src="a2.jpg" alt="White seaside architecture over an empty beach" loading="lazy"><figcaption><span class="mono">02</span>A sky in a color you almost never see.</figcaption></figure>
+   <figure><img src="a3.jpg" alt="Bedroom open to the sea in soft light" loading="lazy"><figcaption><span class="mono">03</span>The perfect moment. You stay in it.</figcaption></figure>
+   <figure><img src="a4.jpg" alt="Mirrored pavilion in the sand reflecting a palm at sunset" loading="lazy"><figcaption><span class="mono">04</span>Letting go, reflected back at you.</figcaption></figure>
+  </div>
+ </article>
+ <article class="chap luz">
+  <div class="chap-copy"><span class="mono tag">Primera Luz · Boca Chica</span><h3>Primera Luz.</h3><p>Then the light comes up, and what you lost is the one thing you can’t forget.</p></div>
+  <div class="reel">
+   <figure><img src="b1.jpg" alt="Woman sitting on a rooftop at night" loading="lazy"><figcaption><span class="mono">05</span>She’s still there every time you close your eyes.</figcaption></figure>
+   <figure><img src="b2.jpg" alt="Pink motel under a deep blue sky" loading="lazy"><figcaption><span class="mono">06</span>Motel lights, and a love that ended too fast.</figcaption></figure>
+   <figure><img src="b3.jpg" alt="Motel pool at night under yellow lights" loading="lazy"><figcaption><span class="mono">07</span>Blue water, yellow light, nobody left to call.</figcaption></figure>
+   <figure><img src="b4.jpg" alt="Green-tiled window framing the sun on the sea" loading="lazy"><figcaption><span class="mono">08</span>First light. Was any of it real?</figcaption></figure>
+  </div>
+ </article>
+</section>
+
 <section class="sec" id="listen" aria-labelledby="listen-h">
  <div class="sec-head"><h2 id="listen-h">Start here.</h2></div>
  <p class="status"><b>We’re in the demo stage, which makes right now the time to get involved.</b> If you see the right artist on one of these records, this is the window to bring them in, before anything is locked. These are demos and works in progress, not final masters. Songs marked <span class="wip-key">in progress</span> are being finished now. Tap any song and the next song keeps playing. It works on your lock screen, in the car and over Bluetooth, and the arrow downloads any track.</p>
@@ -279,7 +311,7 @@ h1,h2,h3,p,figure,ul{margin:0}ul{padding:0;list-style:none}.wrap{position:relati
 </section>
 
 <section class="sec contact" aria-labelledby="contact-h">
- <div class="sec-head"><h2 id="contact-h">Let’s talk.</h2><span class="mono tag">03 · Next step</span></div>
+ <div class="sec-head"><h2 id="contact-h">Let’s talk.</h2><span class="mono tag">04 · Next step</span></div>
  <p class="letter">If you hear what I hear, I’d love to sit down. I’m ready when you are.<span class="mono">— Roberto · VENNO</span></p>
  <div class="reach">
   <a href="mailto:Robertpreiss@preissagency.net?subject=Hoy%20Se%20Bebe%2C%20Ma%C3%B1ana%20Vemo"><span class="mono">Email</span><b>Robertpreiss@preissagency.net</b></a>
